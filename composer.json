@@ -1,0 +1,15 @@
+{
+    "name": "wemmbley/doc-engine",
+    "autoload": {
+        "psr-4": {
+            "DocEngine\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Wemmbley",
+            "email": "golevv.rustam@gmail.com"
+        }
+    ],
+    "require": {}
+}
